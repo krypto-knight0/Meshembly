@@ -1,0 +1,18 @@
+# Godot regenerates its import cache. Keep .uid and .import files in Git.
+/.godot/
+/build/
+/.tools/
+*.tmp
+*.log
+
+# Local signing and export secrets
+export_credentials.cfg
+*.p12
+*.pfx
+
+# Local development and reference files
+/mods/
+/assets/
+/concepts/
+/tests/
+/tools/
